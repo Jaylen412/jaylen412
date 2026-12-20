@@ -14,11 +14,10 @@
 ### 🌟 About Me
 
 - 💻 5 years of Software Engineering experience
-- 🎓 Pursuing a M.S. in Computer Science (Artificial Intelligence Concentration) @ Eastern Kentucky University
+- 🎓 M.S. in Computer Science
 - 🏙️ Born & raised Detroiter building tech for community impact.
-- 📡 Founder of **Signals | Neighborhood Intelligence** - A data & analytics tool helping Detroit community organizations reach at-risk homeowners prior to being displaced.
-- 📚 Building a solid foundation in **Supervised** and **Unsupervised** Machine Learning. Turning labeled data into reliable predictions and unlabeled data into surprising insights.
-- 🧠 Exploring AI/ML applications in urban resilience and small-business analytics.
+- 📡 Founder of **Signals | Neighborhood Intelligence** - AI Data & analytics platform helping Detroit community organizations reach at-risk homeowners prior to being displaced.
+- 🧠 Building a solid foundation in **Supervised** and **Unsupervised** Machine Learning. Turning labeled data into reliable predictions and unlabeled data into surprising insights.
 
 ---
 
